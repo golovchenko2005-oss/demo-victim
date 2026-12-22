@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: <твой-ник>/demo-action@v1
+      - uses: golovchenko2005-oss/demo-action@v1
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
